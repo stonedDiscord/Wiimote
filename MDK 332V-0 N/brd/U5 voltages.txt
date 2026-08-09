@@ -1,0 +1,26 @@
+1 - cap to gnd
+2 - 3.v3 (ON only) connects to seeprom, etc
+3+16 - off has the battery voltage, but ON raises to 3.19v
+4+7+10 - bat+
+5+6+11 - off has the battery voltage, but ON goes down to 3v
+8 - 3.18v (ON only)
+9 - gnd
+12 - goes to EXT4. 0v on and off
+13 - 3.23v (ON and OFF)
+14 - 1.85v (ON only). goes to U6
+15 - 1.85v (ON and OFF)
+
+
+I forgot to check the voltages on the inductors. next time...
+
+i removed U5 from the wii remote and checked for internal connections (inside the cip) and got these: 3+16; 5+6
+I soldered U5 to a dip adapter. connected 4+7+10; 5+6+11 and 3+16. I aplied 3.32v and got the following readings:
+1 - 2.8v
+2 - 0v
+8 - 1.3v
+11 - 3.17v
+12 - 3.17v
+13 - 0.5v
+14 - 0.5v
+15 - 0v
+16 - 0.2v
