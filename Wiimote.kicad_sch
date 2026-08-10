@@ -34652,7 +34652,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:SSOP16"
+		(property "Footprint" "Package_SO:SSOP-16_3.9x4.9mm_P0.635mm"
 			(at 116.84 121.92 0)
 			(hide yes)
 			(show_name no)
