@@ -333,7 +333,7 @@
         0,
         1,
         0,
-        1,
+        0,
         0,
         1,
         2
@@ -411,7 +411,7 @@
       [
         0,
         2,
-        1,
+        0,
         2,
         0,
         0,
@@ -482,7 +482,7 @@
       "four_way_junction": "ignore",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
-      "isolated_pin_label": "warning",
+      "isolated_pin_label": "ignore",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
@@ -692,7 +692,7 @@
         "uuid": "9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
       }
     ],
-    "used_designators": "D4,TP4,#PWR1-36",
+    "used_designators": "#FLG1-2,D4,TP4,#PWR1-36",
     "variants": []
   },
   "sheets": [

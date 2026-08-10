@@ -128,6 +128,537 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:PESD3V3L4UW"
 			(pin_numbers
 				(hide yes)
@@ -3786,516 +4317,6 @@
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "P$2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Wiimote-eagle-import:L"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -2.54 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Wiimote:L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "L_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.27 0)
-					(mid 0 1.27)
-					(end 1.27 0)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.27 0)
-					(mid 2.54 1.27)
-					(end 3.81 0)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -2.54 0 0)
-					(length 0)
-					(name "IN/OUT"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "P$1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 0 180)
-					(length 0)
-					(name "OUT/IN"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "P$2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Wiimote-eagle-import:LED0603"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -10.16 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -10.16 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.0795)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Wiimote:0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED0603_1_0"
-				(polyline
-					(pts
-						(xy -2.54 1.524) (xy -2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -5.08 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.54 -1.524)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.524) (xy 0 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.1176 3.683) (xy -0.2286 4.1656)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.9398 3.6068) (xy -0.7112 3.7592)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5588 3.2004) (xy -1.1176 3.683)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5588 3.2004) (xy -0.5334 3.937)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 3.937) (xy -0.6604 3.937)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.2286 4.1656) (xy -2.0066 2.1336)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.2286 4.1656) (xy -0.5588 3.2004)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.524) (xy 0 -1.524)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy -2.54 1.524)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.127 3.5814) (xy 1.016 4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.3048 3.5052) (xy 0.5334 3.6576)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.6858 3.0988) (xy 0.127 3.5814)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.6858 3.0988) (xy 0.7112 3.8354)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.7112 3.8354) (xy 0.5842 3.8354)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 4.064) (xy -0.762 2.032)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 4.064) (xy 0.6858 3.0988)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 0)
-					(name "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 2.54)
-					(name "C"
 						(effects
 							(font
 								(size 0 0)
@@ -10180,6 +10201,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "X"
 		(exclude_from_sim no)
@@ -10564,6 +10700,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40e8a95d-066e-42e4-837a-c4a012d28068")
+	)
+	(junction
+		(at 83.82 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "427fe1e9-511a-40a7-930b-b64bfd47a41f")
 	)
 	(junction
 		(at 370.84 40.64)
@@ -11208,6 +11350,12 @@
 		(uuid "bf9c5928-51cc-4f19-a384-23ca487a0916")
 	)
 	(junction
+		(at 67.31 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c154cdf6-dd51-4649-bb01-eac1ca54608b")
+	)
+	(junction
 		(at 215.9 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11326,6 +11474,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d61c9911-af01-4b19-afbc-88eb5307b753")
+	)
+	(junction
+		(at 127 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d657f1fc-a880-490d-abfe-2bfa98e1a213")
 	)
 	(junction
 		(at 243.84 43.18)
@@ -12695,16 +12849,6 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 160.02) (xy 307.34 160.02)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "33cd1ba3-dc34-49e7-bea9-c134cd085554")
-	)
-	(wire
-		(pts
 			(xy 345.44 48.26) (xy 345.44 45.72)
 		)
 		(stroke
@@ -13805,7 +13949,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 121.92) (xy 93.98 121.92)
+			(xy 76.2 121.92) (xy 83.82 121.92)
 		)
 		(stroke
 			(width 0.1524)
@@ -13942,6 +14086,16 @@
 			(type solid)
 		)
 		(uuid "798c4d19-ecf0-4e22-8b1e-aa6e43e9c57a")
+	)
+	(wire
+		(pts
+			(xy 67.31 134.62) (xy 73.66 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7998f20a-ae46-4f0c-97d8-2e2908bbf1d1")
 	)
 	(wire
 		(pts
@@ -15005,7 +15159,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 134.62) (xy 73.66 134.62)
+			(xy 55.88 134.62) (xy 67.31 134.62)
 		)
 		(stroke
 			(width 0.1524)
@@ -15415,16 +15569,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 114.3) (xy 93.98 114.3)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "b998ac3d-aa79-4709-9b4a-c8703bfbcdbe")
-	)
-	(wire
-		(pts
 			(xy 309.88 124.46) (xy 322.58 124.46)
 		)
 		(stroke
@@ -15705,6 +15849,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 121.92) (xy 93.98 121.92)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c8c92989-a480-4c99-929f-e59d453fc9cc")
+	)
+	(wire
+		(pts
 			(xy 226.06 149.86) (xy 231.14 149.86)
 		)
 		(stroke
@@ -15822,6 +15976,26 @@
 			(type solid)
 		)
 		(uuid "d017747a-7254-435e-a2f5-4cdeea78eba7")
+	)
+	(wire
+		(pts
+			(xy 90.17 114.3) (xy 93.98 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d06147b9-a79e-46b6-9660-5cac9a59ee1e")
+	)
+	(wire
+		(pts
+			(xy 81.28 114.3) (xy 82.55 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d09ea68e-a867-41f8-ba86-758b67462717")
 	)
 	(wire
 		(pts
@@ -16185,6 +16359,16 @@
 	)
 	(wire
 		(pts
+			(xy 307.34 160.02) (xy 309.88 160.02)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e4006ed3-0a1b-4a98-91f4-b10f295005c4")
+	)
+	(wire
+		(pts
 			(xy 208.28 137.16) (xy 205.74 137.16)
 		)
 		(stroke
@@ -16242,6 +16426,16 @@
 			(type solid)
 		)
 		(uuid "e6065588-7362-4892-a174-fa20d656057c")
+	)
+	(wire
+		(pts
+			(xy 67.31 134.62) (xy 73.66 134.62)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e6c18fb9-1f27-4528-a540-34e571c1a23f")
 	)
 	(wire
 		(pts
@@ -17416,6 +17610,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 83.82 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "004597dc-c455-4297-9c5d-cef7bdf34d43")
+		(property "Reference" "#FLG01"
+			(at 85.725 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 87.63 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 83.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ddb8a90-1d61-4f88-9221-08a2ea1ed1fb")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:R0402")
 		(at 254 119.38 0)
 		(unit 1)
@@ -18464,8 +18737,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:F0603")
-		(at 86.36 114.3 0)
+		(lib_id "Device:Fuse")
+		(at 86.36 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18475,29 +18748,27 @@
 		(dnp no)
 		(uuid "0d5a3684-1264-4181-9e2a-bbe0650f86db")
 		(property "Reference" "F1"
-			(at 81.28 111.76 0)
+			(at 86.36 112.268 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Value" "F0603"
-			(at 81.28 118.11 0)
+		(property "Value" "Fuse"
+			(at 86.36 116.205 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.778 1.5113)
+					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Footprint" "Wiimote:0603"
-			(at 86.36 114.3 0)
+			(at 86.36 116.078 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18518,7 +18789,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Fuse"
 			(at 86.36 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -18626,8 +18897,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:L")
-		(at 165.1 149.86 90)
+		(lib_id "Device:L")
+		(at 165.1 148.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18637,7 +18908,7 @@
 		(dnp no)
 		(uuid "136d27e2-721c-4023-aa48-f107639d1351")
 		(property "Reference" "L3"
-			(at 163.83 149.86 0)
+			(at 165.1 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18648,7 +18919,7 @@
 			)
 		)
 		(property "Value" "L"
-			(at 165.1 149.86 0)
+			(at 165.1 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18659,7 +18930,7 @@
 			)
 		)
 		(property "Footprint" "Wiimote:L"
-			(at 165.1 149.86 0)
+			(at 165.1 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18670,7 +18941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 149.86 0)
+			(at 165.1 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18681,7 +18952,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 149.86 0)
+			(at 165.1 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18691,16 +18962,95 @@
 				)
 			)
 		)
-		(pin "P$1"
+		(pin "1"
 			(uuid "2d991ebf-52bc-47d3-91c2-4aadb760aeb9")
 		)
-		(pin "P$2"
+		(pin "2"
 			(uuid "683bddd2-b445-490b-a680-cdbf3d34984d")
 		)
 		(instances
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 127 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1503eeff-ff52-4a92-86e4-1f1e498b55c1")
+		(property "Reference" "#FLG02"
+			(at 125.095 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 123.19 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 127 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57790005-6364-4364-9e5b-7e8d52f25cf7")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -19400,8 +19750,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:L")
-		(at 312.42 160.02 0)
+		(lib_id "Device:L")
+		(at 313.69 160.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19411,7 +19761,7 @@
 		(dnp no)
 		(uuid "1fee9807-1127-4f5a-85ad-4e6642be30c5")
 		(property "Reference" "L6"
-			(at 308.3897 159.6539 0)
+			(at 313.3239 164.0503 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19422,7 +19772,7 @@
 			)
 		)
 		(property "Value" "L"
-			(at 312.42 160.02 0)
+			(at 313.69 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19433,7 +19783,7 @@
 			)
 		)
 		(property "Footprint" "Wiimote:L"
-			(at 312.42 160.02 0)
+			(at 313.69 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19444,7 +19794,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 160.02 0)
+			(at 313.69 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19455,7 +19805,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 312.42 160.02 0)
+			(at 313.69 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19465,10 +19815,10 @@
 				)
 			)
 		)
-		(pin "P$1"
+		(pin "1"
 			(uuid "8652878b-9123-4d76-8368-82fe76dc76f1")
 		)
-		(pin "P$2"
+		(pin "2"
 			(uuid "dbf45faf-1fe7-4705-b64a-bcd96c95d9b9")
 		)
 		(instances
@@ -19644,7 +19994,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 73.66 134.62 270)
+		(at 67.31 134.62 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19655,7 +20005,7 @@
 		(fields_autoplaced yes)
 		(uuid "20bb041e-abe2-4290-8a00-bc87d837f30f")
 		(property "Reference" "#PWR016"
-			(at 67.31 134.62 0)
+			(at 60.96 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19666,7 +20016,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 134.6199 90)
+			(at 63.5 134.6199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19677,7 +20027,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19688,7 +20038,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19699,7 +20049,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 134.62 0)
+			(at 67.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22305,8 +22655,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:LED0603")
-		(at 358.14 160.02 180)
+		(lib_id "Device:LED")
+		(at 359.41 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22316,7 +22666,7 @@
 		(dnp no)
 		(uuid "3ee64e0b-ee96-4784-8170-346203e03377")
 		(property "Reference" "D6"
-			(at 357.1586 157.0771 0)
+			(at 360.3914 162.9629 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22327,7 +22677,7 @@
 			)
 		)
 		(property "Value" "LED0603"
-			(at 368.3 156.21 0)
+			(at 349.25 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22337,8 +22687,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 358.14 160.02 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 359.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22349,7 +22699,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 160.02 0)
+			(at 359.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22360,7 +22710,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 160.02 0)
+			(at 359.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22817,8 +23167,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:L")
-		(at 312.42 190.5 0)
+		(lib_id "Device:L")
+		(at 313.69 190.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22828,7 +23178,7 @@
 		(dnp no)
 		(uuid "4413e1cb-5cac-4048-8852-9c9177b993f6")
 		(property "Reference" "L7"
-			(at 316.5513 190.0434 0)
+			(at 313.2334 186.3687 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22839,7 +23189,7 @@
 			)
 		)
 		(property "Value" "L"
-			(at 312.42 190.5 0)
+			(at 313.69 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22850,7 +23200,7 @@
 			)
 		)
 		(property "Footprint" "Wiimote:L"
-			(at 312.42 190.5 0)
+			(at 313.69 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22861,7 +23211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 190.5 0)
+			(at 313.69 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22872,7 +23222,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 312.42 190.5 0)
+			(at 313.69 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22882,10 +23232,10 @@
 				)
 			)
 		)
-		(pin "P$1"
+		(pin "1"
 			(uuid "46ab834a-4860-4a02-93eb-d55c0b650b4c")
 		)
-		(pin "P$2"
+		(pin "2"
 			(uuid "f3e6d386-75b1-456d-be71-9b2d0bff9217")
 		)
 		(instances
@@ -30090,7 +30440,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 121.92 270)
+		(at 83.82 121.92 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30101,7 +30451,7 @@
 		(fields_autoplaced yes)
 		(uuid "964134d7-95aa-4435-a1e4-a479388b5441")
 		(property "Reference" "#PWR015"
-			(at 87.63 121.92 0)
+			(at 77.47 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30112,7 +30462,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 90.17 121.9199 90)
+			(at 80.01 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30123,7 +30473,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 121.92 0)
+			(at 83.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30134,7 +30484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 121.92 0)
+			(at 83.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30145,7 +30495,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 121.92 0)
+			(at 83.82 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32026,8 +32376,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:LED0603")
-		(at 358.14 154.94 180)
+		(lib_id "Device:LED")
+		(at 359.41 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32037,7 +32387,7 @@
 		(dnp no)
 		(uuid "b8c6d3af-77b8-4f7b-9717-f162b5fe4a8d")
 		(property "Reference" "D5"
-			(at 358.14 151.13 0)
+			(at 359.41 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32048,7 +32398,7 @@
 			)
 		)
 		(property "Value" "LED0603"
-			(at 368.3 151.13 0)
+			(at 349.25 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32058,8 +32408,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 358.14 154.94 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 359.41 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32070,7 +32420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 154.94 0)
+			(at 359.41 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32081,7 +32431,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 154.94 0)
+			(at 359.41 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33960,8 +34310,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:LED0603")
-		(at 358.14 165.1 180)
+		(lib_id "Device:LED")
+		(at 359.41 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33971,7 +34321,7 @@
 		(dnp no)
 		(uuid "c9ffbd24-9d64-4803-8be1-bae6a6aad318")
 		(property "Reference" "D7"
-			(at 357.2936 162.1571 0)
+			(at 360.2564 168.0429 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33982,7 +34332,7 @@
 			)
 		)
 		(property "Value" "LED0603"
-			(at 368.3 161.29 0)
+			(at 349.25 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33992,8 +34342,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 358.14 165.1 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34004,7 +34354,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 165.1 0)
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34015,7 +34365,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 165.1 0)
+			(at 359.41 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36065,8 +36415,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:LED0603")
-		(at 358.14 170.18 180)
+		(lib_id "Device:LED")
+		(at 359.41 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36076,7 +36426,7 @@
 		(dnp no)
 		(uuid "ed186c0f-556b-41a6-b4d3-ea964501f9c3")
 		(property "Reference" "D8"
-			(at 357.091 167.1696 0)
+			(at 360.459 173.1904 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36087,7 +36437,7 @@
 			)
 		)
 		(property "Value" "LED0603"
-			(at 368.3 166.37 0)
+			(at 349.25 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36097,8 +36447,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 358.14 170.18 0)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 359.41 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36109,7 +36459,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 170.18 0)
+			(at 359.41 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36120,7 +36470,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 358.14 170.18 0)
+			(at 359.41 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
