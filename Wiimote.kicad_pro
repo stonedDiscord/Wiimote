@@ -30,13 +30,13 @@
         "fab_text_italic": false,
         "fab_text_size_h": 1.0,
         "fab_text_size_v": 1.0,
-        "fab_text_thickness": 0.15,
+        "fab_text_thickness": 0.1,
         "fab_text_upright": false,
         "other_line_width": 0.1,
         "other_text_italic": false,
         "other_text_size_h": 1.0,
         "other_text_size_v": 1.0,
-        "other_text_thickness": 0.15,
+        "other_text_thickness": 0.1,
         "other_text_upright": false,
         "pads": {
           "drill": 0.8,
@@ -692,7 +692,7 @@
         "uuid": "9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
       }
     ],
-    "used_designators": "#PWR1-36",
+    "used_designators": "TP4,#PWR1-36",
     "variants": []
   },
   "sheets": [

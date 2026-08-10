@@ -5,6 +5,129 @@
 	(uuid "decfafb6-b392-4c95-8bf5-18562b656029")
 	(paper "User" 437.1848 219.9894)
 	(lib_symbols
+		(symbol "Connector:TestPoint_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Small"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -5059,318 +5182,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Wiimote-eagle-import:TP"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -0.3979 1.3875 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.016 0.8636)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Wiimote:TP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TP_1_0"
-				(circle
-					(center 1.27 0)
-					(radius 1.27)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at 0 0 0)
-					(length 0)
-					(name "TP"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Wiimote-eagle-import:TP_L"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -0.3979 1.3875 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.016 0.8636)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Wiimote:TP_L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TP_L_1_0"
-				(circle
-					(center 1.27 0)
-					(radius 1.27)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at 0 0 0)
-					(length 0)
-					(name "TP"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Wiimote-eagle-import:TP_M"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -0.3979 1.3875 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.016 0.8636)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Wiimote:TP_M"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TP_M_1_0"
-				(circle
-					(center 1.27 0)
-					(radius 1.27)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at 0 0 0)
-					(length 0)
-					(name "TP"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Wiimote-eagle-import:U1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -10415,12 +10226,6 @@
 		(uuid "0362db5c-2c3a-42cf-9be7-d3c077a40c18")
 	)
 	(junction
-		(at 231.14 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "037a312f-a17b-4a90-a843-b8c3b9ad6af0")
-	)
-	(junction
 		(at 213.36 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10469,12 +10274,6 @@
 		(uuid "0a801e99-ee83-4769-850d-8d6923e2158b")
 	)
 	(junction
-		(at 360.68 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b6b228b-2301-45d0-9c4a-5f4f28fc573a")
-	)
-	(junction
 		(at 358.14 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10515,12 +10314,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "143216f0-7086-4f88-a245-e482a500cc4d")
-	)
-	(junction
-		(at 208.2594 33.6928)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1695bf43-2c55-4461-a2f9-72ba91f0c8df")
 	)
 	(junction
 		(at 345.44 111.76)
@@ -10715,6 +10508,12 @@
 		(uuid "3ab2db55-c9a3-4fc8-a5f7-ef350ec17d07")
 	)
 	(junction
+		(at 208.28 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f8731f1-1335-4974-91a6-d67726fdd746")
+	)
+	(junction
 		(at 373.38 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10725,18 +10524,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42fb1879-4017-4bfc-8432-69b39269810c")
-	)
-	(junction
-		(at 228.6 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "431fa9dc-b46b-4fc1-83f7-9b983f729623")
-	)
-	(junction
-		(at 309.88 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44b8672c-1257-4e02-8a2a-cf5b77d00db1")
 	)
 	(junction
 		(at 246.38 27.94)
@@ -10769,12 +10556,6 @@
 		(uuid "4c551fa2-699f-4f9f-9a68-d618568ae636")
 	)
 	(junction
-		(at 231.14 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c5fbdb3-2d24-4ee7-b1d7-41efa6e213f9")
-	)
-	(junction
 		(at 218.44 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10803,12 +10584,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50ee63a4-f546-44dc-a594-3f4bd846255a")
-	)
-	(junction
-		(at 43.18 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5123b79a-1449-4772-832a-810f9e42bc6a")
 	)
 	(junction
 		(at 238.76 91.44)
@@ -10865,12 +10640,6 @@
 		(uuid "59d31f79-1bde-4407-9591-93cf62d39f82")
 	)
 	(junction
-		(at 373.38 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c47796a-0d4d-41f2-9650-c4198b45cc5b")
-	)
-	(junction
 		(at 350.52 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10893,12 +10662,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f21a5ee-53ce-4337-be93-0335b304d5cc")
-	)
-	(junction
-		(at 358.14 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60c012b1-e7f0-429a-9705-523d8b58cd88")
 	)
 	(junction
 		(at 345.44 106.68)
@@ -10979,12 +10742,6 @@
 		(uuid "7190fa5f-aed8-4572-add8-f38f6bbdc760")
 	)
 	(junction
-		(at 368.3 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7210b910-6650-466f-bc21-e64ff9789b43")
-	)
-	(junction
 		(at 345.44 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11007,12 +10764,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "766cd1f7-2395-4b25-b1a3-3118da4e774d")
-	)
-	(junction
-		(at 91.44 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76d19ab4-eb85-40ab-ad0c-eb8a1653d417")
 	)
 	(junction
 		(at 281.94 129.54)
@@ -11039,12 +10790,6 @@
 		(uuid "7b468adf-b48c-433d-828c-7fda80e50edd")
 	)
 	(junction
-		(at 350.52 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7c1fa0ea-def4-4d40-af72-07a8f59d0b5b")
-	)
-	(junction
 		(at 289.56 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11067,12 +10812,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8136abfd-f748-4eaa-b884-5717d62c607b")
-	)
-	(junction
-		(at 373.38 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "822c177c-8da6-4921-b6e7-4ba9d522906e")
 	)
 	(junction
 		(at 274.32 76.2)
@@ -11111,12 +10850,6 @@
 		(uuid "8c0e3b01-fdff-4cbc-b0ef-6ca12ef0abaa")
 	)
 	(junction
-		(at 248.92 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8d70aa31-97a9-4932-aa4a-5b3924a9c56b")
-	)
-	(junction
 		(at 17.78 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11127,12 +10860,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f7b79d5-057c-43d8-914e-c08384840e8d")
-	)
-	(junction
-		(at 43.18 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "903efcee-11c5-42e3-9ccd-a40d675aae77")
 	)
 	(junction
 		(at 378.46 25.4)
@@ -11375,6 +11102,12 @@
 		(uuid "bc8d8a18-5f8d-41d2-801e-8155498fa9a6")
 	)
 	(junction
+		(at 208.28 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bec4d178-dcfc-4e70-b275-68f1489dff37")
+	)
+	(junction
 		(at 309.88 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11429,12 +11162,6 @@
 		(uuid "ca0141ae-0be4-4ade-a5e4-59376c6d7627")
 	)
 	(junction
-		(at 373.38 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ca6e87d2-df29-4291-a337-37763cf4d062")
-	)
-	(junction
 		(at 370.84 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11445,12 +11172,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ccbe474d-4aac-42e6-93ba-da8770e4718d")
-	)
-	(junction
-		(at 350.52 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cd56f326-b67e-4a6f-be1e-3a98751f8e94")
 	)
 	(junction
 		(at 353.06 139.7)
@@ -11469,18 +11190,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce3ce922-ce52-475d-a539-7289603a9031")
-	)
-	(junction
-		(at 358.14 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf2121e3-2c17-48d2-8b18-2124c910ddfd")
-	)
-	(junction
-		(at 208.28 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfde7229-64b8-451b-8517-b60821143369")
 	)
 	(junction
 		(at 218.44 91.44)
@@ -11591,12 +11300,6 @@
 		(uuid "e1b66db2-db0f-4328-995b-74c888e77bbe")
 	)
 	(junction
-		(at 208.28 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e35bcd70-6a7b-48ab-bbaf-fa5400a00914")
-	)
-	(junction
 		(at 55.88 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11607,12 +11310,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7ec8300-4f8b-406c-9805-6cf75ee5e27a")
-	)
-	(junction
-		(at 358.14 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e9920fb8-5328-4e87-b336-b950e330acdf")
 	)
 	(junction
 		(at 246.38 22.86)
@@ -11741,12 +11438,6 @@
 		(uuid "fd0b61ba-017c-4eb4-9729-a66513f41389")
 	)
 	(junction
-		(at 187.96 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fdb67c03-d111-439f-9de1-83a11fdff6fe")
-	)
-	(junction
 		(at 350.52 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11838,16 +11529,6 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 129.54) (xy 363.22 129.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "027136cd-ef29-4269-a35b-b34f6a400224")
-	)
-	(wire
-		(pts
 			(xy 307.34 119.38) (xy 307.34 114.3)
 		)
 		(stroke
@@ -11918,7 +11599,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 43.2178) (xy 208.28 43.18)
+			(xy 208.28 41.91) (xy 208.28 43.18)
 		)
 		(stroke
 			(width 0.1524)
@@ -11935,16 +11616,6 @@
 			(type solid)
 		)
 		(uuid "05a83415-e4dd-4b3b-a669-da7cb0e0081f")
-	)
-	(wire
-		(pts
-			(xy 373.38 170.18) (xy 373.38 165.1)
-		)
-		(stroke
-			(width 0.8128)
-			(type solid)
-		)
-		(uuid "0757be73-a817-45ff-99b3-39291cb68176")
 	)
 	(wire
 		(pts
@@ -12298,16 +11969,6 @@
 	)
 	(wire
 		(pts
-			(xy 350.52 76.2) (xy 360.68 76.2)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "178f4d63-8602-44da-8e2b-e593261a16cd")
-	)
-	(wire
-		(pts
 			(xy 185.42 114.3) (xy 187.96 114.3)
 		)
 		(stroke
@@ -12358,7 +12019,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 127) (xy 43.18 127)
+			(xy 38.1 127) (xy 50.8 127)
 		)
 		(stroke
 			(width 0.1524)
@@ -12395,16 +12056,6 @@
 			(type solid)
 		)
 		(uuid "1b8f76f3-adc5-4d6e-b149-e6266e439f76")
-	)
-	(wire
-		(pts
-			(xy 208.2594 41.3128) (xy 208.28 43.2178)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "1cf35081-d666-45f5-ace3-722304560e87")
 	)
 	(wire
 		(pts
@@ -12798,16 +12449,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 142.24) (xy 236.22 142.24)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "2e01e108-3f75-4644-856e-b3260d7d9e6d")
-	)
-	(wire
-		(pts
 			(xy 317.5 114.3) (xy 322.58 114.3)
 		)
 		(stroke
@@ -12875,16 +12516,6 @@
 			(type solid)
 		)
 		(uuid "30743717-6d19-4d00-a922-07775af0dd08")
-	)
-	(wire
-		(pts
-			(xy 208.2594 33.0407) (xy 208.28 33.02)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "310a6964-3608-4f3d-80ac-e2531a379ef7")
 	)
 	(wire
 		(pts
@@ -13228,16 +12859,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.2594 33.6928) (xy 210.2021 33.655)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "429bf7ee-2118-47f4-8b47-98bede7751bd")
-	)
-	(wire
-		(pts
 			(xy 381 73.66) (xy 381 81.28)
 		)
 		(stroke
@@ -13298,7 +12919,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.105 50.8) (xy 208.28 50.8)
+			(xy 205.74 50.8) (xy 208.28 50.8)
 		)
 		(stroke
 			(width 0.1524)
@@ -13548,16 +13169,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 149.86) (xy 231.14 149.86)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "511e6322-9634-400c-a67b-c5b6c082ec05")
-	)
-	(wire
-		(pts
 			(xy 256.54 91.44) (xy 259.08 91.44)
 		)
 		(stroke
@@ -13765,16 +13376,6 @@
 			(type solid)
 		)
 		(uuid "5dd54e3d-44eb-4c6b-8e40-7433c6481c02")
-	)
-	(wire
-		(pts
-			(xy 373.38 160.02) (xy 373.38 154.94)
-		)
-		(stroke
-			(width 0.8128)
-			(type solid)
-		)
-		(uuid "5f2e78c2-c5d2-4f39-bda0-c6b9db621be8")
 	)
 	(wire
 		(pts
@@ -14108,16 +13709,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 127) (xy 50.8 127)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "77ca7e99-b6c8-4e9d-9c59-468360ee8483")
-	)
-	(wire
-		(pts
 			(xy 261.62 114.3) (xy 261.62 106.68)
 		)
 		(stroke
@@ -14235,16 +13826,6 @@
 			(type solid)
 		)
 		(uuid "7aec18c8-104d-4f84-b597-02568f90ca37")
-	)
-	(wire
-		(pts
-			(xy 91.44 132.08) (xy 91.44 129.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "7b168ff1-8ff7-499c-ad4a-b5c6349deba3")
 	)
 	(wire
 		(pts
@@ -14648,7 +14229,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 129.54) (xy 91.44 127)
+			(xy 91.44 127) (xy 91.44 132.08)
 		)
 		(stroke
 			(width 0.1524)
@@ -15108,16 +14689,6 @@
 	)
 	(wire
 		(pts
-			(xy 210.2021 33.655) (xy 212.09 33.655)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a0a16c79-f5a7-4671-8b50-9a9189ecba6f")
-	)
-	(wire
-		(pts
 			(xy 251.46 132.08) (xy 243.84 132.08)
 		)
 		(stroke
@@ -15228,7 +14799,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 129.54) (xy 228.6 129.54)
+			(xy 223.52 129.54) (xy 231.14 129.54)
 		)
 		(stroke
 			(width 0.1524)
@@ -15328,7 +14899,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 165.1) (xy 373.38 160.02)
+			(xy 373.38 154.94) (xy 373.38 177.8)
 		)
 		(stroke
 			(width 0.8128)
@@ -15478,16 +15049,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.2594 33.6928) (xy 208.2594 33.0407)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "af31d0c5-3e05-4ad2-add5-2c1d79393ed4")
-	)
-	(wire
-		(pts
 			(xy 375.92 91.44) (xy 375.92 86.36)
 		)
 		(stroke
@@ -15608,7 +15169,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 68.58) (xy 350.52 68.58)
+			(xy 347.98 68.58) (xy 360.68 68.58)
 		)
 		(stroke
 			(width 0.1524)
@@ -15725,6 +15286,16 @@
 			(type solid)
 		)
 		(uuid "bc89c0c7-8562-4c47-afd1-f6c17d386f3a")
+	)
+	(wire
+		(pts
+			(xy 208.28 33.02) (xy 212.09 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcb793bc-212b-40c5-a5c9-0a7369568633")
 	)
 	(wire
 		(pts
@@ -15878,7 +15449,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 142.24) (xy 231.14 142.24)
+			(xy 223.52 142.24) (xy 236.22 142.24)
 		)
 		(stroke
 			(width 0.1524)
@@ -15938,7 +15509,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 149.86) (xy 226.06 149.86)
+			(xy 226.06 149.86) (xy 236.22 149.86)
 		)
 		(stroke
 			(width 0.1524)
@@ -15985,16 +15556,6 @@
 			(type solid)
 		)
 		(uuid "ccb99d62-c577-4e40-8957-d0284f913a6b")
-	)
-	(wire
-		(pts
-			(xy 350.52 68.58) (xy 360.68 68.58)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "cd1b043d-cda8-44fa-9419-bfebf6d12f37")
 	)
 	(wire
 		(pts
@@ -16088,6 +15649,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 33.02) (xy 208.28 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2b9488c-4731-42b9-8d35-0ff8c9ea1a6e")
+	)
+	(wire
+		(pts
 			(xy 347.98 73.66) (xy 347.98 76.2)
 		)
 		(stroke
@@ -16095,16 +15666,6 @@
 			(type solid)
 		)
 		(uuid "d33e8303-71c6-49a7-acbd-8fad1acb32cd")
-	)
-	(wire
-		(pts
-			(xy 193.04 157.48) (xy 187.96 157.48)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d3bc0569-1c3e-4ced-8cd7-5eeb4bc8540f")
 	)
 	(wire
 		(pts
@@ -16198,16 +15759,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 129.54) (xy 231.14 129.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d7148b87-43d3-4ab1-8dec-0dbdaa277482")
-	)
-	(wire
-		(pts
 			(xy 322.58 185.42) (xy 322.58 187.96)
 		)
 		(stroke
@@ -16255,16 +15806,6 @@
 			(type solid)
 		)
 		(uuid "d99ddb40-96bc-45ce-a6d6-5019833ab38f")
-	)
-	(wire
-		(pts
-			(xy 358.14 147.32) (xy 363.22 147.32)
-		)
-		(stroke
-			(width 0.8128)
-			(type solid)
-		)
-		(uuid "da9f592b-487f-40df-9d04-48672c9fdb1e")
 	)
 	(wire
 		(pts
@@ -16468,7 +16009,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 147.32) (xy 358.14 147.32)
+			(xy 353.06 147.32) (xy 363.22 147.32)
 		)
 		(stroke
 			(width 0.8128)
@@ -16488,7 +16029,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 76.2) (xy 350.52 76.2)
+			(xy 347.98 76.2) (xy 360.68 76.2)
 		)
 		(stroke
 			(width 0.1524)
@@ -16515,16 +16056,6 @@
 			(type solid)
 		)
 		(uuid "e800c63f-292a-4791-a348-81980d84e779")
-	)
-	(wire
-		(pts
-			(xy 373.38 177.8) (xy 373.38 170.18)
-		)
-		(stroke
-			(width 0.8128)
-			(type solid)
-		)
-		(uuid "e8525efb-2654-4cd1-ad79-88d7c264a754")
 	)
 	(wire
 		(pts
@@ -16878,13 +16409,23 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 129.54) (xy 358.14 129.54)
+			(xy 345.44 129.54) (xy 363.22 129.54)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(uuid "f5792121-3764-4e02-82ab-63b2d102f43a")
+	)
+	(wire
+		(pts
+			(xy 208.28 31.75) (xy 208.28 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6745253-1f0a-40e8-a56c-c5f322ca60cb")
 	)
 	(wire
 		(pts
@@ -16898,7 +16439,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 157.48) (xy 182.88 157.48)
+			(xy 182.88 157.48) (xy 193.04 157.48)
 		)
 		(stroke
 			(width 0.1524)
@@ -18149,7 +17690,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 73.66 132.08 90)
 		(unit 1)
 		(body_style 1)
@@ -18181,7 +17722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 73.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -19545,7 +19086,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 177.8 160.02 270)
 		(unit 1)
 		(body_style 1)
@@ -19577,7 +19118,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 177.8 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -20343,7 +19884,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 215.9 152.4 90)
 		(unit 1)
 		(body_style 1)
@@ -20375,7 +19916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 215.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -20421,7 +19962,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 246.38 21.59 90)
 		(unit 1)
 		(body_style 1)
@@ -20453,7 +19994,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 246.38 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -20794,7 +20335,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP_M")
+		(lib_id "Connector:TestPoint_Small")
 		(at 78.74 111.76 90)
 		(unit 1)
 		(body_style 1)
@@ -20826,7 +20367,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP_M"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 78.74 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -22193,7 +21734,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 360.68 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -22225,7 +21766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 360.68 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -22271,7 +21812,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 248.92 80.01 90)
 		(unit 1)
 		(body_style 1)
@@ -22303,7 +21844,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 248.92 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -22783,7 +22324,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 254 21.59 90)
 		(unit 1)
 		(body_style 1)
@@ -22815,7 +22356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 254 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -23371,7 +22912,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 238.76 86.36 270)
 		(unit 1)
 		(body_style 1)
@@ -23403,7 +22944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23449,7 +22990,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 312.42 85.09 90)
 		(unit 1)
 		(body_style 1)
@@ -23481,7 +23022,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 312.42 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -25287,7 +24828,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 347.98 180.34 270)
 		(unit 1)
 		(body_style 1)
@@ -25319,7 +24860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 347.98 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -25588,7 +25129,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 299.72 106.68 180)
 		(unit 1)
 		(body_style 1)
@@ -25620,7 +25161,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 299.72 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25666,7 +25207,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP_L")
+		(lib_id "Connector:TestPoint_Small")
 		(at 350.52 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -25698,7 +25239,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP_L"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 350.52 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -28106,7 +27647,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 304.8 119.38 180)
 		(unit 1)
 		(body_style 1)
@@ -28138,7 +27679,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 304.8 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -28184,7 +27725,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP_M")
+		(lib_id "Connector:TestPoint_Small")
 		(at 309.88 64.77 90)
 		(unit 1)
 		(body_style 1)
@@ -28216,7 +27757,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP_M"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 309.88 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -28939,7 +28480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP_M")
+		(lib_id "Connector:TestPoint_Small")
 		(at 307.34 57.15 90)
 		(unit 1)
 		(body_style 1)
@@ -28971,7 +28512,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP_M"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 307.34 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29097,7 +28638,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 208.28 33.02 0)
+		(at 208.28 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29108,7 +28649,7 @@
 		(fields_autoplaced yes)
 		(uuid "890438d2-34db-4647-ab8a-79368181dbb5")
 		(property "Reference" "#PWR04"
-			(at 208.28 36.83 0)
+			(at 208.28 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29119,7 +28660,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 208.28 27.94 0)
+			(at 208.28 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29129,7 +28670,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 33.02 0)
+			(at 208.28 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29140,7 +28681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 33.02 0)
+			(at 208.28 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29151,7 +28692,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 208.28 33.02 0)
+			(at 208.28 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29174,7 +28715,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 63.5 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -29206,7 +28747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -29410,7 +28951,7 @@
 	)
 	(symbol
 		(lib_id "Wiimote-eagle-import:R0402")
-		(at 208.2594 38.7728 270)
+		(at 208.28 39.37 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29420,7 +28961,7 @@
 		(dnp no)
 		(uuid "8e63737b-6d06-4deb-9445-1e3d4eab21d6")
 		(property "Reference" "R16"
-			(at 207.8124 35.6945 0)
+			(at 207.833 36.2917 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29431,7 +28972,7 @@
 			)
 		)
 		(property "Value" "R0402"
-			(at 204.6974 34.3203 0)
+			(at 204.718 34.9175 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29442,7 +28983,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 208.2594 38.7728 0)
+			(at 208.28 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29453,7 +28994,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.2594 38.7728 0)
+			(at 208.28 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29464,7 +29005,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 208.2594 38.7728 0)
+			(at 208.28 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29865,7 +29406,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 379.73 25.4 0)
 		(unit 1)
 		(body_style 1)
@@ -29897,7 +29438,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 379.73 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -30066,7 +29607,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 137.16 121.92 90)
 		(unit 1)
 		(body_style 1)
@@ -30098,7 +29639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 137.16 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -30543,7 +30084,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 312.42 90.17 90)
 		(unit 1)
 		(body_style 1)
@@ -30575,7 +30116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 312.42 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -30783,7 +30324,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 106.68 172.72 180)
 		(unit 1)
 		(body_style 1)
@@ -30815,7 +30356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 106.68 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -30861,7 +30402,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 66.04 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -30893,7 +30434,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 66.04 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -32892,7 +32433,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP_L")
+		(lib_id "Connector:TestPoint_Small")
 		(at 347.98 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -32924,7 +32465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP_L"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 347.98 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -33355,7 +32896,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 246.38 29.21 270)
 		(unit 1)
 		(body_style 1)
@@ -33387,7 +32928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 246.38 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -33514,7 +33055,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 379.73 30.48 0)
 		(unit 1)
 		(body_style 1)
@@ -33546,7 +33087,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 379.73 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -34461,8 +34002,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
-		(at 212.09 33.655 0)
+		(lib_id "Connector:TestPoint_Small")
+		(at 212.09 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34472,7 +34013,7 @@
 		(dnp no)
 		(uuid "d5358ed5-9637-4b3b-93a1-8c50b9f25c3d")
 		(property "Reference" "TP202"
-			(at 211.6921 32.2675 0)
+			(at 211.6921 31.6325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34483,7 +34024,7 @@
 			)
 		)
 		(property "Value" "TP"
-			(at 212.09 33.655 0)
+			(at 212.09 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34493,8 +34034,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
-			(at 212.09 33.655 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 212.09 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34505,7 +34046,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 33.655 0)
+			(at 212.09 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34516,7 +34057,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 212.09 33.655 0)
+			(at 212.09 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35081,7 +34622,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 378.46 157.48 270)
 		(unit 1)
 		(body_style 1)
@@ -35113,7 +34654,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 378.46 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -35863,7 +35404,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 378.46 172.72 90)
 		(unit 1)
 		(body_style 1)
@@ -35895,7 +35436,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 378.46 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -35941,7 +35482,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 307.34 90.17 90)
 		(unit 1)
 		(body_style 1)
@@ -35973,7 +35514,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 307.34 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -36258,7 +35799,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 368.3 30.48 180)
 		(unit 1)
 		(body_style 1)
@@ -36290,7 +35831,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 368.3 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -36579,7 +36120,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 311.15 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -36611,7 +36152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 311.15 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -36955,7 +36496,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 350.52 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -36987,7 +36528,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 350.52 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -37033,7 +36574,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
+		(lib_id "Connector:TestPoint_Small")
 		(at 396.24 172.72 90)
 		(unit 1)
 		(body_style 1)
@@ -37065,7 +36606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 396.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -37328,8 +36869,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:TP")
-		(at 205.105 50.8 180)
+		(lib_id "Connector:TestPoint_Small")
+		(at 205.74 50.8 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37339,7 +36880,7 @@
 		(dnp no)
 		(uuid "f9ff63a6-7aeb-4e3d-9524-22b46a559e57")
 		(property "Reference" "TP302"
-			(at 205.5029 52.1875 0)
+			(at 206.1379 52.1875 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37350,7 +36891,7 @@
 			)
 		)
 		(property "Value" "TP"
-			(at 205.105 50.8 0)
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37360,8 +36901,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:TP"
-			(at 205.105 50.8 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37372,7 +36913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.105 50.8 0)
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37383,7 +36924,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.105 50.8 0)
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
