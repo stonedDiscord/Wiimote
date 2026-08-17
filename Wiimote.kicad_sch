@@ -5,8 +5,7 @@
 	(uuid "decfafb6-b392-4c95-8bf5-18562b656029")
 	(paper "User" 437.1848 219.9894)
 	(title_block
-		(title "MDK 332V-0")
-		(company "Mitsumi Electric")
+		(title "C/WR-40")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint_Small"
@@ -10352,7 +10351,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Wii remote model: MDK 332V-0 N\nThe parts marked with a purple X are not used.\ngorgyrip, august 2023"
+	(text "Wii remote model: C/WR-40\nbased on schematic by gorgyrip"
 		(exclude_from_sim no)
 		(at 76.2 63.5 0)
 		(effects
