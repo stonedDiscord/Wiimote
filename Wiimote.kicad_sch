@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "decfafb6-b392-4c95-8bf5-18562b656029")
 	(paper "User" 437.1848 219.9894)
+	(title_block
+		(title "MDK 332V-0")
+		(company "Mitsumi Electric")
+	)
 	(lib_symbols
 		(symbol "Connector:TestPoint_Small"
 			(pin_numbers
@@ -1874,6 +1878,312 @@
 					(at 3.81 0 180)
 					(length 2.54)
 					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:Jumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, closed/bridged"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Bridged_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Bridged_0_1"
+				(arc
+					(start -1.524 0.254)
+					(mid 0 0.762)
+					(end 1.524 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Bridged_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4041,213 +4351,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Wiimote-eagle-import:DIODE"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at -5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "Wiimote:DIODE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DIODE_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 0 0)
-					(length 0)
-					(name "A"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 0)
-					(name "K"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Wiimote-eagle-import:EXT"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5054,165 +5157,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Wiimote-eagle-import:JUMPER"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Wiimote:JUMPER"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "JUMPER_1_0"
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 0 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "P$1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.524 1.524)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "P$2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -10576,12 +10520,6 @@
 		(uuid "1e2adb9d-1b0f-4352-9e56-14e7d75c146e")
 	)
 	(junction
-		(at 228.6 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ea3cac5-35b8-47aa-9aec-0f491a26df10")
-	)
-	(junction
 		(at 353.06 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10744,6 +10682,12 @@
 		(uuid "40e8a95d-066e-42e4-837a-c4a012d28068")
 	)
 	(junction
+		(at 215.9 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41d140d5-9957-47b8-b524-9da1f77cfd6c")
+	)
+	(junction
 		(at 83.82 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10754,18 +10698,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42fb1879-4017-4bfc-8432-69b39269810c")
-	)
-	(junction
-		(at 228.6 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "43f64a46-84d4-4433-8a14-fc3440accee6")
-	)
-	(junction
-		(at 353.06 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "45d55248-3c2d-404c-83af-52712c4fbd53")
 	)
 	(junction
 		(at 246.38 27.94)
@@ -10826,12 +10758,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50284850-19fc-48f7-9eaf-e20e038b3291")
-	)
-	(junction
-		(at 353.06 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50db9113-4af3-4b45-8a89-ada8c7dbec77")
 	)
 	(junction
 		(at 205.74 63.5)
@@ -11068,6 +10994,12 @@
 		(uuid "7c9e8635-0b39-423a-b4f4-b4e68291d043")
 	)
 	(junction
+		(at 228.6 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7cc32561-1fcb-41c4-b64f-41c3fb5740bb")
+	)
+	(junction
 		(at 345.44 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11108,6 +11040,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a7386ce-26bf-4976-b5ad-c1a52d355c91")
+	)
+	(junction
+		(at 353.06 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a9b5920-7996-4ffa-9968-370fea5cbb61")
 	)
 	(junction
 		(at 375.92 81.28)
@@ -11692,10 +11630,16 @@
 		(uuid "ef983df2-2eac-4658-b9c3-d464842609a6")
 	)
 	(junction
-		(at 215.9 76.2)
+		(at 228.6 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f0095306-0575-431a-a484-d1ccafc4f7c7")
+		(uuid "f008d22f-890e-4fef-8777-e4301de482f9")
+	)
+	(junction
+		(at 353.06 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f045f171-8e03-4d11-8136-d3725294eaf8")
 	)
 	(junction
 		(at 345.44 27.94)
@@ -12931,6 +12875,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 76.2) (xy 360.68 76.2)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "34c55707-7ad6-4e3f-87a7-ab3632d738c5")
+	)
+	(wire
+		(pts
 			(xy 322.58 35.56) (xy 297.18 35.56)
 		)
 		(stroke
@@ -13441,7 +13395,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 139.7) (xy 228.6 137.16)
+			(xy 228.6 139.7) (xy 228.6 138.43)
 		)
 		(stroke
 			(width 0.1524)
@@ -13951,16 +13905,6 @@
 	)
 	(wire
 		(pts
-			(xy 414.02 162.56) (xy 414.02 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bad2f5b-0fe9-406a-93ed-9a7e65347d66")
-	)
-	(wire
-		(pts
 			(xy 198.12 139.7) (xy 195.58 139.7)
 		)
 		(stroke
@@ -14078,6 +14022,16 @@
 			(type solid)
 		)
 		(uuid "72f5be71-97ab-480a-9799-03f6b6ea9784")
+	)
+	(wire
+		(pts
+			(xy 378.46 22.86) (xy 379.73 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7327abd8-e93f-43da-8ba5-a0f3545056ef")
 	)
 	(wire
 		(pts
@@ -14611,16 +14565,6 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 68.58) (xy 360.68 68.58)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "87b183cc-14b5-4014-9ddb-cf0a441f42ad")
-	)
-	(wire
-		(pts
 			(xy 261.62 129.54) (xy 248.92 129.54)
 		)
 		(stroke
@@ -14678,6 +14622,16 @@
 			(type solid)
 		)
 		(uuid "8963e315-0606-45bf-bc33-2cd5d15ea0b3")
+	)
+	(wire
+		(pts
+			(xy 353.06 68.58) (xy 360.68 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8a6d58c4-34de-4abd-91fa-263c71304732")
 	)
 	(wire
 		(pts
@@ -14858,16 +14812,6 @@
 			(type solid)
 		)
 		(uuid "90df3d51-dec5-4bd9-bb15-2128555682cd")
-	)
-	(wire
-		(pts
-			(xy 215.9 81.28) (xy 215.9 83.82)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "913f75d8-950c-4090-ac37-aa33bc900c81")
 	)
 	(wire
 		(pts
@@ -15661,6 +15605,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 22.86) (xy 370.84 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b75fb406-0c76-473e-b588-2352738aff12")
+	)
+	(wire
+		(pts
 			(xy 345.44 22.86) (xy 350.52 22.86)
 		)
 		(stroke
@@ -15881,6 +15835,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 130.81) (xy 228.6 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0f70444-38c1-42c8-85d5-98f95efa7dd2")
+	)
+	(wire
+		(pts
 			(xy 83.82 132.08) (xy 83.82 134.62)
 		)
 		(stroke
@@ -15918,6 +15882,16 @@
 			(type solid)
 		)
 		(uuid "c3b605ab-21ef-4e95-b866-0cd81ca23145")
+	)
+	(wire
+		(pts
+			(xy 228.6 129.54) (xy 231.14 129.54)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c4650afb-a4af-4b0f-9af9-586409f8b461")
 	)
 	(wire
 		(pts
@@ -16561,16 +16535,6 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 76.2) (xy 360.68 76.2)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "e81eb737-e244-4d58-a141-a8dd4b74f7f4")
-	)
-	(wire
-		(pts
 			(xy 58.42 144.78) (xy 60.96 144.78)
 		)
 		(stroke
@@ -16728,16 +16692,6 @@
 			(type default)
 		)
 		(uuid "eb59d9d7-e40b-42f9-ae74-b993c286e35d")
-	)
-	(wire
-		(pts
-			(xy 228.6 129.54) (xy 231.14 129.54)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "eba826d0-294a-4ad7-952f-3cefd05b9d78")
 	)
 	(wire
 		(pts
@@ -17205,17 +17159,17 @@
 	)
 	(global_label "BT-"
 		(shape bidirectional)
-		(at 314.96 38.1 0)
+		(at 322.58 38.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "05c788e4-830e-4a2f-bfd8-8d83a25f23eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.708 38.1 0)
+			(at 314.832 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17223,7 +17177,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -17253,17 +17207,17 @@
 	)
 	(global_label "SCL"
 		(shape bidirectional)
-		(at 314.96 91.44 0)
+		(at 322.58 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1cd806eb-201e-4e5d-8bd5-0f4172c990af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.4116 91.44 0)
+			(at 315.1284 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17271,7 +17225,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -17325,17 +17279,17 @@
 	)
 	(global_label "BTP"
 		(shape bidirectional)
-		(at 314.96 40.64 0)
+		(at 322.58 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "375c1dde-7bd6-47c5-9c45-5a8240d101a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.4117 40.64 0)
+			(at 315.1283 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17343,7 +17297,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -17373,17 +17327,17 @@
 	)
 	(global_label "BTH"
 		(shape bidirectional)
-		(at 314.96 35.56 0)
+		(at 322.58 35.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "54052313-3afc-47e5-9482-2d6d2447ffa7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.471 35.56 0)
+			(at 315.069 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17391,7 +17345,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -17493,17 +17447,17 @@
 	)
 	(global_label "BT+"
 		(shape bidirectional)
-		(at 314.96 33.02 0)
+		(at 322.58 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "71cccb07-45a1-49c6-9aa5-e377312721a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.708 33.02 0)
+			(at 314.832 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17511,7 +17465,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -17637,17 +17591,17 @@
 	)
 	(global_label "SDA"
 		(shape bidirectional)
-		(at 314.96 93.98 0)
+		(at 322.58 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "a95cb06b-280d-4201-a775-416b024a9106")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 322.4709 93.98 0)
+			(at 315.0691 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17655,7 +17609,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -17709,17 +17663,17 @@
 	)
 	(global_label "WC"
 		(shape bidirectional)
-		(at 314.96 86.36 0)
+		(at 322.58 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.2446 1.2446)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d4b109ae-a490-4b1d-a9f8-c1d620e3c524")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 321.6412 86.36 0)
+			(at 315.8988 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17727,7 +17681,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -18937,8 +18891,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:R0402")
-		(at 228.6 132.08 90)
+		(lib_id "Device:R")
+		(at 228.6 134.62 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18948,7 +18902,7 @@
 		(dnp yes)
 		(uuid "125d8aa0-e010-42e5-8674-e58bdf98d26c")
 		(property "Reference" "R33"
-			(at 229.047 135.1583 0)
+			(at 231.6783 134.173 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18959,7 +18913,7 @@
 			)
 		)
 		(property "Value" "R0402"
-			(at 232.162 136.5325 0)
+			(at 233.0525 131.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18970,7 +18924,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 228.6 132.08 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18981,7 +18935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 132.08 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18992,7 +18946,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 228.6 132.08 0)
+			(at 228.6 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20971,8 +20925,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:JUMPER")
-		(at 375.92 22.86 180)
+		(lib_id "Jumper:Jumper_2_Bridged")
+		(at 374.65 22.86 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20982,7 +20937,7 @@
 		(dnp no)
 		(uuid "286610e0-495b-4538-b379-f32738928c0f")
 		(property "Reference" "J1"
-			(at 375.412 24.13 90)
+			(at 374.142 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20993,7 +20948,7 @@
 			)
 		)
 		(property "Value" "JUMPER"
-			(at 375.92 22.86 0)
+			(at 374.65 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21004,7 +20959,7 @@
 			)
 		)
 		(property "Footprint" "Wiimote:JUMPER"
-			(at 375.92 22.86 0)
+			(at 374.65 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21015,7 +20970,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 22.86 0)
+			(at 374.65 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21026,7 +20981,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 375.92 22.86 0)
+			(at 374.65 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22080,7 +22035,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:DIODE"
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 388.62 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -27513,7 +27468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H13mm"
 			(at 284.48 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -33771,8 +33726,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:DIODE")
-		(at 215.9 78.74 90)
+		(lib_id "Device:D")
+		(at 215.9 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33782,7 +33737,7 @@
 		(dnp yes)
 		(uuid "c12a0c6b-a367-4cda-a9ea-ba0104c45b50")
 		(property "Reference" "D9"
-			(at 215.0359 83.044 0)
+			(at 216.7641 75.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33793,7 +33748,7 @@
 			)
 		)
 		(property "Value" "DIODE"
-			(at 219.71 83.82 0)
+			(at 212.09 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33803,8 +33758,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:DIODE"
-			(at 215.9 78.74 0)
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
+			(at 215.9 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33815,7 +33770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 78.74 0)
+			(at 215.9 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33826,7 +33781,29 @@
 			)
 		)
 		(property "Description" ""
-			(at 215.9 78.74 0)
+			(at 215.9 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 215.9 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 215.9 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34275,7 +34252,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "U1"
+		(property "Value" "Mitsumi 5K"
 			(at 60.96 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -36968,7 +36945,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wiimote:DIODE"
+		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 295.91 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -37312,8 +37289,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:R0402")
-		(at 353.06 73.66 270)
+		(lib_id "Device:R")
+		(at 353.06 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37323,7 +37300,7 @@
 		(dnp yes)
 		(uuid "f3d943f9-ac0d-414a-9e7d-99343c6294cb")
 		(property "Reference" "R36"
-			(at 352.613 70.5817 0)
+			(at 349.9817 72.837 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37334,7 +37311,7 @@
 			)
 		)
 		(property "Value" "R0402"
-			(at 349.498 69.2075 0)
+			(at 348.6075 75.952 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37345,7 +37322,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 353.06 73.66 0)
+			(at 353.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37356,7 +37333,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 73.66 0)
+			(at 353.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37367,7 +37344,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 353.06 73.66 0)
+			(at 353.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
