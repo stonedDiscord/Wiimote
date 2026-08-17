@@ -1,0 +1,124 @@
+(footprint "Button_Pad_6mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.85 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3b69c664-5b5f-4680-9236-51b5d55ab52a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Button_Pad_6mm"
+		(at 0 2.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ed8e4468-a838-49b8-b9cf-89dae9287ede")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "422a0413-4acd-43ac-bdd2-fe05b87c3151")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0751b80-fce9-4bde-80e2-5cd5e9652f4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 3.05 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4f339cbd-ddb7-4f46-9ac6-8b777b02b9c8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2c0c8d55-e4ec-4f3a-8a45-fce8dea01424")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 -3.5 180)
+		(size 0.5 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0) (xy -0.4 -0.7) (xy -1.5 -1) (xy -2.25 -1.75) (xy -1.873881 -2) (xy 1.75 -2) (xy 2.25 -3)
+					(xy 2.25 -3.75) (xy -1.65 -3.75) (xy -1.4 -4.35) (xy 2.45 -4.5) (xy 2.75 -3.7) (xy 2.75 -2.8) (xy 2 -1.5)
+					(xy 0.4 -0.7)
+				)
+				(width 0.2)
+				(fill yes)
+			)
+		)
+		(uuid "13b6f504-ec19-49f0-a269-3fae7328d2cd")
+	)
+	(pad "2" smd custom
+		(at 0 3.4)
+		(size 0.5 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0 0) (xy -0.4 -0.7) (xy -1.5 -1) (xy -2.25 -1.75) (xy -1.873881 -2) (xy 1.75 -2) (xy 2.25 -3)
+					(xy 2.25 -3.75) (xy -1.65 -3.75) (xy -1.4 -4.35) (xy 2.45 -4.5) (xy 2.75 -3.7) (xy 2.75 -2.8) (xy 2 -1.5)
+					(xy 0.4 -0.7)
+				)
+				(width 0.2)
+				(fill yes)
+			)
+		)
+		(uuid "1ad67bc3-15e4-4bde-b1f6-90d89f23ae20")
+	)
+	(embedded_fonts no)
+)

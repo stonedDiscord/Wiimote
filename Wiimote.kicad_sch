@@ -1363,6 +1363,173 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:FerriteBead_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at 1.905 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "FerriteBead_Small"
+				(at 1.905 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.8288 0.2794) (xy -1.1176 1.4986) (xy 1.8288 -0.2032) (xy 1.1176 -1.4224) (xy -1.8288 0.2794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.889) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -0.7874)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Fuse"
 			(pin_numbers
 				(hide yes)
@@ -4725,165 +4892,6 @@
 				)
 			)
 			(symbol "FIL0402_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.27 0)
-					(mid 0 1.27)
-					(end 1.27 0)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.27 0)
-					(mid 2.54 1.27)
-					(end 3.81 0)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin bidirectional line
-					(at -2.54 0 0)
-					(length 0)
-					(name "IN/OUT"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 5.08 0 180)
-					(length 0)
-					(name "OUT/IN"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Wiimote-eagle-import:FIL0603"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at -2.54 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Wiimote:0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "FIL0603_1_0"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy -1.27 0)
@@ -10819,12 +10827,6 @@
 		(uuid "59d31f79-1bde-4407-9591-93cf62d39f82")
 	)
 	(junction
-		(at 350.52 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5d9514ee-a857-4b07-b651-c0847638cc28")
-	)
-	(junction
 		(at 353.06 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11015,12 +11017,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8035750d-bf4b-435d-a227-06a67bf4ed6b")
-	)
-	(junction
-		(at 274.32 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8404abdf-f351-4284-8e2b-b9caabfaebbc")
 	)
 	(junction
 		(at 198.12 144.78)
@@ -11347,12 +11343,6 @@
 		(uuid "bec4d178-dcfc-4e70-b275-68f1489dff37")
 	)
 	(junction
-		(at 309.88 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf9c5928-51cc-4f19-a384-23ca487a0916")
-	)
-	(junction
 		(at 67.31 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11393,6 +11383,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6e859c5-e0bd-4e33-888c-49d8b3f690d8")
+	)
+	(junction
+		(at 274.32 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8095c83-850b-46ce-b8c4-0d347101c193")
 	)
 	(junction
 		(at 345.44 121.92)
@@ -12064,7 +12060,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 106.68) (xy 238.76 106.68)
+			(xy 238.76 106.68) (xy 242.57 106.68)
 		)
 		(stroke
 			(width 0.1524)
@@ -12624,23 +12620,13 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 64.77) (xy 309.88 66.04)
+			(xy 247.65 109.22) (xy 248.92 109.22)
 		)
 		(stroke
-			(width 0.1524)
-			(type solid)
+			(width 0)
+			(type default)
 		)
-		(uuid "292a5aa9-14cc-435d-9cc6-de67337638bc")
-	)
-	(wire
-		(pts
-			(xy 309.88 66.04) (xy 307.34 66.04)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "2b29a32c-0dcc-4116-a1f8-cdf22dede0f2")
+		(uuid "2a0b1efc-b7f6-4320-a10a-3a5de145be44")
 	)
 	(wire
 		(pts
@@ -12861,6 +12847,16 @@
 			(type solid)
 		)
 		(uuid "3321c57c-b960-4104-be30-1262168825fa")
+	)
+	(wire
+		(pts
+			(xy 241.3 109.22) (xy 242.57 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33281d89-4a2d-448b-9e2a-580b07a17ab2")
 	)
 	(wire
 		(pts
@@ -13301,16 +13297,6 @@
 			(type solid)
 		)
 		(uuid "4a6caad5-9a1b-40bd-ba3e-c810596ccca9")
-	)
-	(wire
-		(pts
-			(xy 274.32 76.2) (xy 274.32 81.28)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4a739d3d-0d78-4f04-9a85-341821e92c6f")
 	)
 	(wire
 		(pts
@@ -14734,16 +14720,6 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 66.04) (xy 309.88 66.04)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8ddfb283-3ace-4f76-9f47-a1ba24c90ad5")
-	)
-	(wire
-		(pts
 			(xy 182.88 147.32) (xy 182.88 134.62)
 		)
 		(stroke
@@ -15644,6 +15620,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 104.14) (xy 248.92 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b923ec86-0902-4e03-96bd-e37b7bf0f0b9")
+	)
+	(wire
+		(pts
 			(xy 289.56 137.16) (xy 281.94 137.16)
 		)
 		(stroke
@@ -15984,16 +15970,6 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 81.28) (xy 307.34 66.04)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "cac2b59a-7064-4d2a-8953-d5f78b6a45f5")
-	)
-	(wire
-		(pts
 			(xy 309.88 142.24) (xy 309.88 129.54)
 		)
 		(stroke
@@ -16261,6 +16237,16 @@
 			(type solid)
 		)
 		(uuid "d8641223-223f-4514-b62c-873aeb93b3aa")
+	)
+	(wire
+		(pts
+			(xy 241.3 104.14) (xy 242.57 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d893178a-e882-4078-808a-5c8f779721ac")
 	)
 	(wire
 		(pts
@@ -16824,6 +16810,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 106.68) (xy 261.62 106.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f0720113-a2ad-4e49-a407-92c2570c032c")
+	)
+	(wire
+		(pts
 			(xy 350.52 63.5) (xy 345.44 63.5)
 		)
 		(stroke
@@ -16974,16 +16970,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 106.68) (xy 261.62 106.68)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "f9b7db7b-59b3-4eae-8e55-d13171ba9966")
-	)
-	(wire
-		(pts
 			(xy 358.14 35.56) (xy 358.14 38.1)
 		)
 		(stroke
@@ -17061,16 +17047,6 @@
 			(type solid)
 		)
 		(uuid "fc0e1326-b1aa-4e32-8914-40a81cc5ff46")
-	)
-	(wire
-		(pts
-			(xy 274.32 81.28) (xy 307.34 81.28)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "fdb6dd0e-6259-4e74-bb2b-333f94951ee7")
 	)
 	(wire
 		(pts
@@ -17177,6 +17153,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BTU"
+		(shape bidirectional)
+		(at 398.78 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "0b3aa15f-95ec-41ad-a46d-2b1ba46e9db5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.291 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BT1"
+		(shape bidirectional)
+		(at 398.78 143.51 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "10f0d159-0345-4d95-ae29-7897f11480e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.1724 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -17420,30 +17444,6 @@
 			)
 		)
 	)
-	(global_label "BTCOM"
-		(shape bidirectional)
-		(at 322.58 66.04 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "67941ba0-cc36-477f-9bd6-216b18bb2215")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 312.402 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "BT+"
 		(shape bidirectional)
 		(at 322.58 33.02 180)
@@ -17636,6 +17636,30 @@
 			)
 		)
 	)
+	(global_label "BT2"
+		(shape bidirectional)
+		(at 398.78 149.86 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "c4084e21-bf93-49a0-be6d-8893ac273f28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.1724 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "LED2"
 		(shape bidirectional)
 		(at 347.98 160.02 0)
@@ -17649,6 +17673,54 @@
 		(uuid "c9f78ee8-1ce1-41c3-ad2c-bcf994f3b231")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 356.5577 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BTR"
+		(shape bidirectional)
+		(at 398.78 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "ce1632f5-7b46-4d47-af78-8a0ea88d36ce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.2317 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BTA"
+		(shape bidirectional)
+		(at 398.78 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "d1a72de1-e613-4adf-bd36-a8912c6a369c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.0539 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17681,6 +17753,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BTL"
+		(shape bidirectional)
+		(at 398.78 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "f0e018cf-dace-4fc8-8f6f-6189413f8ea3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 405.9946 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BTD"
+		(shape bidirectional)
+		(at 398.78 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "f83740d5-a958-404c-afef-a10c3f59c82b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 406.2317 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -17996,6 +18116,86 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "042b67f3-c35e-44be-a2c5-8d3f4e24204d")
+		(property "Reference" "SW3"
+			(at 393.7 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_4mm"
+			(at 393.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "319f2d52-09e0-42df-805b-ae501e75cc85")
+		)
+		(pin "2"
+			(uuid "7e9b84d9-9e67-43ec-9972-bf583c694913")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -21006,6 +21206,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b21763c-2721-4679-b421-3439a953718c")
+		(property "Reference" "SW2"
+			(at 393.7 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_4mm"
+			(at 393.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf897583-197e-4fc3-b0f9-835525993b71")
+		)
+		(pin "2"
+			(uuid "9594bc9e-8048-42d0-ad7e-40f2bf25943e")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:SPK_PAD")
 		(at 190.5 139.7 180)
 		(unit 1)
@@ -21237,6 +21517,84 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 274.32 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e3e0958-87bf-41e5-b178-bd275812f810")
+		(property "Reference" "#PWR037"
+			(at 274.32 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 274.32 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 274.32 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f87e03a7-fa78-47b0-be1c-ac869764ea8a")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -23537,6 +23895,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "468887b4-12fe-40d3-99ef-cd361c78a761")
+		(property "Reference" "SW4"
+			(at 393.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_4mm"
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66996cf5-bc8d-4a6d-b6fb-c3e5644ff844")
+		)
+		(pin "2"
+			(uuid "3a484572-99ac-4bbe-8d9f-668332a32d28")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 276.86 106.68 90)
 		(unit 1)
@@ -24931,6 +25369,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 388.62 149.86 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c215815-0427-4e3c-b85b-89885dca9da7")
+		(property "Reference" "#PWR044"
+			(at 382.27 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 149.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91bf0987-1bad-4c26-9e4e-f9392ce3b3bd")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:U2")
 		(at 139.7 134.62 270)
 		(unit 1)
@@ -26035,6 +26552,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 388.62 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67bd1cf6-c768-4b38-b495-f4559ea8ebc0")
+		(property "Reference" "#PWR039"
+			(at 382.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f7a7f8f-d0d6-4586-ba5c-d0b03252e55b")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:C0603")
 		(at 353.06 40.64 0)
 		(unit 1)
@@ -27032,8 +27628,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:FIL0603")
-		(at 243.84 106.68 0)
+		(lib_id "Device:FerriteBead_Small")
+		(at 245.11 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27043,7 +27639,7 @@
 		(dnp no)
 		(uuid "74bcce40-5651-4cce-8824-3f4fde5768b8")
 		(property "Reference" "FIL6"
-			(at 247.65 105.41 0)
+			(at 243.84 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27054,7 +27650,7 @@
 			)
 		)
 		(property "Value" "FIL0603"
-			(at 243.84 106.68 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27064,8 +27660,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 243.84 106.68 0)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27076,7 +27672,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 106.68 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27087,7 +27683,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.84 106.68 0)
+			(at 245.11 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27123,7 +27719,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74f776cc-a917-4fa0-811b-ae02bd6dbadf")
-		(property "Reference" "SW11"
+		(property "Reference" "SW6"
 			(at 281.94 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27187,7 +27783,7 @@
 		(instances
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
-					(reference "SW11")
+					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -27275,7 +27871,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:FIL0603")
+		(lib_id "Device:FerriteBead_Small")
 		(at 345.44 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -27445,7 +28041,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "792dffa0-bc73-43ea-a983-faa2c165ba0b")
-		(property "Reference" "SW12"
+		(property "Reference" "SW13"
 			(at 281.94 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27509,7 +28105,7 @@
 		(instances
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
-					(reference "SW12")
+					(reference "SW13")
 					(unit 1)
 				)
 			)
@@ -27526,7 +28122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79c17d72-795f-4ca7-bdae-95e50d8ddc68")
-		(property "Reference" "SW10"
+		(property "Reference" "SW7"
 			(at 281.94 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27590,7 +28186,7 @@
 		(instances
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
-					(reference "SW10")
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -27936,7 +28532,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:FIL0603")
+		(lib_id "Device:FerriteBead_Small")
 		(at 213.36 119.38 180)
 		(unit 1)
 		(body_style 1)
@@ -28469,84 +29065,6 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "TP27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 309.88 64.77 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8195b59f-5afe-49d7-b25e-d4646966c608")
-		(property "Reference" "TP00"
-			(at 308.4925 65.1679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 0.8636)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "TP_M"
-			(at 309.88 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 309.88 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 309.88 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55207337-9c82-4f3e-8d13-a4a8c0a8820f")
-		)
-		(instances
-			(project "Wiimote"
-				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
-					(reference "TP00")
 					(unit 1)
 				)
 			)
@@ -29860,7 +30378,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:FIL0603")
+		(lib_id "Device:FerriteBead_Small")
 		(at 210.82 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -30828,6 +31346,86 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "CAMERA0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e47cc9d-7683-4e31-8e4d-8b1cf75cf7fa")
+		(property "Reference" "SW11"
+			(at 393.7 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_6mm"
+			(at 393.7 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "569f2305-a509-4077-8583-1be62d88a7ab")
+		)
+		(pin "2"
+			(uuid "a9650029-e0d8-4808-8c27-1da4aa73c8e1")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW11")
 					(unit 1)
 				)
 			)
@@ -31837,8 +32435,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:FIL0603")
-		(at 243.84 109.22 0)
+		(lib_id "Device:FerriteBead_Small")
+		(at 245.11 109.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31848,7 +32446,7 @@
 		(dnp no)
 		(uuid "ac16ff36-e8c8-44b9-9a3d-2e573db11cc4")
 		(property "Reference" "FIL4"
-			(at 247.65 107.95 0)
+			(at 243.84 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31859,7 +32457,7 @@
 			)
 		)
 		(property "Value" "FIL0603"
-			(at 243.84 109.22 0)
+			(at 245.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31869,8 +32467,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 243.84 109.22 0)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 245.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31881,7 +32479,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 109.22 0)
+			(at 245.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31892,7 +32490,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.84 109.22 0)
+			(at 245.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31912,6 +32510,86 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "FIL4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac35c8d3-7abf-4387-9271-c472e6d5390d")
+		(property "Reference" "SW10"
+			(at 393.7 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_6mm"
+			(at 393.7 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "829c6e0f-f67d-4f04-8d80-16072440416d")
+		)
+		(pin "2"
+			(uuid "f7d7d837-6255-4bc1-8ffc-e9330c650667")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW10")
 					(unit 1)
 				)
 			)
@@ -33987,8 +34665,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wiimote-eagle-import:FIL0603")
-		(at 243.84 104.14 0)
+		(lib_id "Device:FerriteBead_Small")
+		(at 245.11 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33998,7 +34676,7 @@
 		(dnp no)
 		(uuid "c4c3e138-b17d-41d6-9b51-af3e2717577c")
 		(property "Reference" "FIL3"
-			(at 247.65 102.87 0)
+			(at 243.84 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34009,7 +34687,7 @@
 			)
 		)
 		(property "Value" "FIL0603"
-			(at 243.84 104.14 0)
+			(at 245.11 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34019,8 +34697,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Wiimote:0603"
-			(at 243.84 104.14 0)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 245.11 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34031,7 +34709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 104.14 0)
+			(at 245.11 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34042,7 +34720,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.84 104.14 0)
+			(at 245.11 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34078,7 +34756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4d062ad-4926-44d1-bd43-63a127e6bec0")
-		(property "Reference" "SW13"
+		(property "Reference" "SW12"
 			(at 281.94 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34142,7 +34820,7 @@
 		(instances
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
-					(reference "SW13")
+					(reference "SW12")
 					(unit 1)
 				)
 			)
@@ -34489,6 +35167,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc7b5a04-d4ee-427d-b754-4a3fc1bfad33")
+		(property "Reference" "SW1"
+			(at 393.7 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_4mm"
+			(at 393.7 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d26c29bf-0499-4e7c-b32a-487ab807d47f")
+		)
+		(pin "2"
+			(uuid "9c99121a-74bb-438e-8191-f9ade8777cf9")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:R0402")
 		(at 370.84 160.02 0)
 		(unit 1)
@@ -34645,6 +35403,85 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0043202-06ef-458a-b04b-147fc768a483")
+		(property "Reference" "#PWR040"
+			(at 382.27 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 126.9999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49db6adb-06d0-476c-9540-02c5a6b8f47d")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -35208,6 +36045,85 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 105.41 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5df648d-6ca3-4110-8fa2-c539545f4ae6")
+		(property "Reference" "#PWR042"
+			(at 382.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a84dba9-8ab3-4ec2-b723-487ac1c59167")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -36351,6 +37267,85 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 143.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eabefaeb-a712-49b7-a0ed-f52e323c6501")
+		(property "Reference" "#PWR043"
+			(at 382.27 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ce4b1c1-5a72-4b25-b975-48c4c019c8b8")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -38037,6 +39032,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 393.7 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc180686-fc50-4bcc-a2eb-198d8297bad0")
+		(property "Reference" "SW8"
+			(at 393.7 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 393.7 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wiimote:Button_Pad_7.5mm"
+			(at 393.7 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 393.7 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "883bac9f-fd92-46ba-b90f-6dc579d7505c")
+		)
+		(pin "2"
+			(uuid "5ebcd833-152d-4d30-9b32-9b1a26d06e27")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:R0402")
 		(at 43.18 129.54 90)
 		(unit 1)
@@ -38196,6 +39271,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 388.62 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd9aa854-0c51-445f-b90e-edc2ce559290")
+		(property "Reference" "#PWR038"
+			(at 382.27 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 114.2999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edfa1108-4f18-4798-8e2e-c0c24c264928")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Wiimote-eagle-import:R0402")
 		(at 358.14 132.08 90)
 		(unit 1)
@@ -38287,7 +39441,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fea75dfd-4e57-4e6a-a8e2-84533cb679bd")
-		(property "Reference" "Y0"
+		(property "Reference" "X1"
 			(at 364.49 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38298,7 +39452,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Y"
+		(property "Value" "26.000"
 			(at 369.57 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -38357,7 +39511,7 @@
 		(instances
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
-					(reference "Y0")
+					(reference "X1")
 					(unit 1)
 				)
 			)
@@ -38439,6 +39593,85 @@
 			(project "Wiimote"
 				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 388.62 133.35 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffc4366e-6f91-4832-9c46-6587b1e4b4ca")
+		(property "Reference" "#PWR041"
+			(at 382.27 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 388.62 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eada938b-c188-4f70-80b0-8ed7766ae3bb")
+		)
+		(instances
+			(project "Wiimote"
+				(path "/9d5f80c8-cf3a-49e0-aef7-ec7f1d99db9d"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
