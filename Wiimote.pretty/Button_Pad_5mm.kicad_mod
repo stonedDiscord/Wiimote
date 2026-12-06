@@ -1,0 +1,182 @@
+(footprint "Button_Pad_5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 3.7 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "dc785f2d-ca79-425e-a8dd-2d4eee0bad47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Button_Pad_5mm"
+		(at 0 2.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1c221643-2f68-47c8-8faf-d827ff1ae88d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "756a9ffe-b13a-4bd6-9e87-7486a4631aa2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66d65d74-f56b-498e-b7ec-f630a88a5af7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end -3 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4915d486-3045-46a3-be92-7395b9955012")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "32b519b0-d634-4181-a6fe-0b79598f5c12")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -1.1 -1.1)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.489148 0.416511) (xy 0.75 0.75) (xy 0.429844 -1.491093) (xy -0.84601 -0.855538)
+				)
+				(width 0.2)
+				(fill yes)
+			)
+			(gr_arc
+				(start -1.489148 0.416511)
+				(mid -0.84601 -0.855538)
+				(end 0.429844 -1.491093)
+				(width 0.2)
+			)
+		)
+		(uuid "7de5a4df-1b46-4d0b-9f1d-01bb170e310e")
+	)
+	(pad "1" smd custom
+		(at 1.1 1.1 180)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.489148 0.416511) (xy 0.75 0.75) (xy 0.429844 -1.491093) (xy -0.84601 -0.855538)
+				)
+				(width 0.2)
+				(fill yes)
+			)
+			(gr_arc
+				(start -1.489148 0.416511)
+				(mid -0.84601 -0.855538)
+				(end 0.429844 -1.491093)
+				(width 0.2)
+			)
+		)
+		(uuid "33b34793-6a27-4d66-b3fe-c492bfbb419e")
+	)
+	(pad "2" smd custom
+		(at -1.1 1.1 90)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.489148 0.416511) (xy 0.75 0.75) (xy 0.429844 -1.491093) (xy -0.84601 -0.855538)
+				)
+				(width 0.2)
+				(fill yes)
+			)
+			(gr_arc
+				(start -1.489148 0.416511)
+				(mid -0.84601 -0.855538)
+				(end 0.429844 -1.491093)
+				(width 0.2)
+			)
+		)
+		(uuid "c83bdaab-4545-4696-97ab-4da40b5e101a")
+	)
+	(pad "2" smd custom
+		(at 1.1 -1.1 270)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.489148 0.416511) (xy 0.75 0.75) (xy 0.429844 -1.491093) (xy -0.84601 -0.855538)
+				)
+				(width 0.2)
+				(fill yes)
+			)
+			(gr_arc
+				(start -1.489148 0.416511)
+				(mid -0.84601 -0.855538)
+				(end 0.429844 -1.491093)
+				(width 0.2)
+			)
+		)
+		(uuid "6be763a4-393d-48ae-b434-a9cd6aa4f4da")
+	)
+	(embedded_fonts no)
+)
